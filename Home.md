@@ -12,6 +12,12 @@ There are lists of potential [PCs](http://www.newegg.com/Product/ProductList.asp
 * [another similar example?](http://dx.doi.org/10.1063/1.4899235)
 * [another similar example?](http://dx.doi.org/10.1063/1.4898090)
 
+### Phonon-related (thanks to Sam)
+
+* [Explained: Phonons (MIT News)](http://news.mit.edu/2010/explained-phonons-0706)
+* [Explanation (Georgia State)](http://hyperphysics.phy-astr.gsu.edu/hbase/solids/phonon.html)
+* [Boltzmann Solver for Phonon Transport (Purdue)](https://engineering.purdue.edu/ME608/webpage/project-reports/navdeep-bte.pdf)
+
 ### Python
 
 * [MPI for Python](http://pythonhosted.org/mpi4py/usrman/index.html)
